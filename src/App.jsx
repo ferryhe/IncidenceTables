@@ -249,6 +249,8 @@ function Explorer({ catalog, language }) {
       <footer className="footer">
         <div><Database size={14} aria-hidden="true" /> {text.snapshot} <span className="footer-dot">·</span> {snapshotDate}</div>
         <a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">{text.boundaries} <ArrowUpRight size={13} aria-hidden="true" /></a>
+        {/* 工信部要求：网站底部标明备案号并链接到 beian.miit.gov.cn */}
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer">京ICP备2026005464号-2</a>
       </footer>
     </main>
   );
